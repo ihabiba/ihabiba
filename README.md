@@ -61,7 +61,7 @@ Flask-based e-commerce platform for student sellers.
 
 ---
 
-👉 **Explore my repositories — I’m actively adding new ML, DL, and full-stack projects.**
+👉 **Explore my repositories — I’ll be adding more Data Science and Software projects as I continue learning and improving.**
 
 ---
 
