@@ -55,6 +55,13 @@ Apps:
 
 ---
 
+### 🔹 Writer Identification using Deep Learning (CNN)
+Offline writer identification system using a deep CNN trained from scratch with geometry-preserving preprocessing and patch-based learning.  
+**Results:** 87.14% Top-1 Accuracy | Macro F1: 0.84 | AUC: 0.99  
+**Tech:** Python, TensorFlow, Keras, OpenCV, CNNs  
+
+---
+
 ### 🔹 CircleMarket  
 Flask-based e-commerce platform for student sellers.  
 **Tech:** Flask, SQLite, Render Deployment
